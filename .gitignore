@@ -1,0 +1,11 @@
+# local config with real keys — never commit
+vision_config.json
+
+# generated artifacts
+_render/
+__pycache__/
+*.pyc
+
+# test residue
+_*test*.png
+_selftest*.py
